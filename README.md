@@ -23,6 +23,8 @@ tpmp-lab2-task4/
 ├── include/        # Interface: header files (.h files)
 │   └── product.h    # Function prototypes and shared declarations
 ├── tests/          # Test input/output files
+│   ├── input.txt            # Input data for the program
+│   └── output.txt           # Program output (generated after run)
 ├── docs/           # Report and test documentation
 │   └── test.md
 └── Makefile        # Build rules
